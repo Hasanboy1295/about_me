@@ -1,0 +1,157 @@
+import type { Content } from "../content-types";
+
+export const ru: Content = {
+  nav: [
+    { href: "#about", label: "Обо мне" },
+    { href: "#tech", label: "Технологии" },
+    { href: "#experience", label: "Опыт" },
+    { href: "#projects", label: "Проекты" },
+    { href: "#contact", label: "Контакты" },
+  ],
+  hero: {
+    badge: "6+ лет опыта",
+    name: "Хасанбой Альберт",
+    role: "Full-Stack Разработчик & AI Инженер",
+    sub: "Full-Stack разработчик с опытом 6+ лет в создании масштабируемых веб-приложений, бэкенд-систем и AI-продуктов. Глубокая экспертиза в TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL API, базах данных и облачной разработке.",
+    location: "Сеул, Южная Корея",
+    cta1: "Мои проекты",
+    cta2: "Контакты",
+    chatTag: "Спросите моего AI обо мне — он знает всё.",
+    stats: [
+      { value: "6+", label: "лет опыта" },
+      { value: "20+", label: "проектов" },
+      { value: "4", label: "языка" },
+    ],
+    langs: [
+      { code: "UZ", label: "O'zbek", level: "Родной" },
+      { code: "EN", label: "English", level: "Свободно" },
+      { code: "KO", label: "한국어", level: "Свободно" },
+      { code: "RU", label: "Русский", level: "Базовый" },
+    ],
+  },
+  about: {
+    title: "Обо мне",
+    body: [
+      "Я Full-Stack разработчик с опытом 6+ лет. Создаю масштабируемые веб-приложения, бэкенд-системы и AI-продукты. Имею глубокий опыт в TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL API, базах данных и облачной разработке.",
+      "Проектирую производственные архитектуры, строю CI/CD пайплайны, интегрирую LLM-системы и повышаю производительность приложений. Эффективно работаю в Agile-командах и быстро адаптируюсь к новым технологиям.",
+    ],
+  },
+  tech: {
+    title: "Технологии",
+    subtitle: "Основные инструменты и технологии, с которыми я работаю ежедневно.",
+    groups: [
+      {
+        name: "Языки программирования",
+        items: ["TypeScript", "JavaScript", "Node.js", "Python", "PHP", "Java"],
+      },
+      {
+        name: "Фреймворки",
+        items: ["FastAPI", "Express", "NestJS", "Django", "Next.js", "React", "Spring Boot"],
+      },
+      {
+        name: "Backend и базы данных",
+        items: ["REST API", "GraphQL", "CRUD", "Redis", "Clean Architecture"],
+      },
+      {
+        name: "DevOps и облако",
+        items: ["Docker", "Kubernetes", "Terraform", "PM2", "Vercel", "CI/CD"],
+      },
+      {
+        name: "AI инженерия",
+        items: ["LLM Integration", "Agentic AI", "RAG", "OpenAI", "Cursor", "Claude", "Codex"],
+      },
+    ],
+  },
+  exp: {
+    title: "Опыт работы",
+    items: [
+      {
+        role: "Full-Stack Разработчик & AI Интегратор",
+        company: "INOFBEE",
+        period: "Март 2024 — Настоящее время",
+        points: [
+          "Разрабатывал масштабируемые full-stack приложения на Next.js, NestJS, FastAPI и React.",
+          "Строил переиспользуемую фронтенд-архитектуру и бэкенд-сервисы.",
+          "Проектировал и интегрировал REST и GraphQL API по принципам Clean Architecture.",
+          "Улучшил производительность API с помощью Redis кэширования и оптимизации бэкенда.",
+          "Строил автоматизированные CI/CD пайплайны с Docker и Terraform.",
+          "Интегрировал LLM и agentic AI рабочие процессы для повышения продуктивности.",
+        ],
+      },
+      {
+        role: "Full-Stack Разработчик",
+        company: "MiriCanvas",
+        period: "Сентябрь 2022 — Январь 2024",
+        points: [
+          "Создавал full-stack приложения на Next.js, React, NestJS и FastAPI.",
+          "Разрабатывал переиспользуемые компоненты и модульные бэкенд-сервисы.",
+          "Проектировал RESTful и GraphQL API с высокопроизводительными сервисами.",
+          "Повышал производительность через Redis кэширование, оптимизацию БД и асинхронную обработку.",
+          "Интегрировал LLM и agentic AI рабочие процессы для интеллектуальной автоматизации.",
+        ],
+      },
+      {
+        role: "Backend Разработчик",
+        company: "CONTEC",
+        period: "Март 2020 — Июнь 2022",
+        points: [
+          "Проектировал масштабируемые бэкенд-сервисы и REST API на Python, FastAPI, Node.js и NestJS.",
+          "Строил модульные архитектуры по принципам Clean Architecture и SOLID.",
+          "Оптимизировал базы данных, Redis кэширование и производительность API.",
+          "Контейнеризировал сервисы с Docker и поддерживал автоматизированные CI/CD пайплайны.",
+        ],
+      },
+    ],
+  },
+  projects: {
+    title: "Проекты",
+    view: "Смотреть все",
+    feat: "Мои основные проекты",
+    items: [
+      {
+        name: "Python Error Analyzer",
+        url: "https://python-error-analyzer.vercel.app",
+        desc: "AI-инструмент, который анализирует ошибки Python и даёт мгновенные понятные объяснения и решения.",
+        tags: ["AI", "Python", "Developer Tool"],
+        category: "AI Инструмент",
+      },
+      {
+        name: "StaticEngine",
+        url: "https://staticengine.com",
+        desc: "AI-powered SaaS platform for generating and testing high-performing advertising creatives.",
+        tags: ["AI", "SaaS", "Full-Stack"],
+        category: "AI Платформа",
+      },
+      {
+        name: "TripOut",
+        url: "https://tripout.uz",
+        desc: "A full-stack travel platform designed to provide users with a modern web experience for discovering and managing travel-related services.",
+        tags: ["Full-Stack", "Travel", "API"],
+        category: "Веб-платформа",
+      },
+      {
+        name: "Mehrob.uz",
+        url: "https://apps.apple.com/uz/app/mehrob-fm/id1639298197",
+        desc: "A Flutter-based cross-platform mobile application with integrated backend services and complete user flows.",
+        tags: ["Flutter", "Mobile", "Backend"],
+        category: "Мобильное приложение",
+      },
+    ],
+  },
+  contact: {
+    title: "Связаться",
+    sub: "Открыт для удалённой AI/Full-Stack работы с международными командами. Оставьте сообщение или свяжитесь напрямую.",
+    email: "jabborovhasan853@gmail.com",
+    phone: "+8210-57191295",
+    github: "https://github.com/Hasanboy1295",
+    linkedin: "https://www.linkedin.com/in/khasanboy-abdujabborov-3491a0247/",
+    website: "https://devicehub.uz",
+  },
+  chat: {
+    title: "Спросить AI",
+    placeholder: "Спросите о моих навыках, опыте или проектах...",
+    send: "Отправить",
+    hint: "Работает на OpenAI",
+  },
+  footer: "© 2026 Хасанбой Альберт. Все права защищены.",
+};

@@ -1,0 +1,31 @@
+"use client";
+import { useLang } from "@/lib/lang-context";
+import Navbar from "./Navbar";
+import Hero from "./Hero";
+import About from "./About";
+import Tech from "./Tech";
+import Experience from "./Experience";
+import Projects from "./Projects";
+import AIChat from "./AIChat";
+import Contact from "./Contact";
+
+export default function PortfolioClient() {
+  const { t } = useLang();
+  return (
+    <div className="relative min-h-screen overflow-x-hidden">
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Tech />
+        <Experience />
+        <Projects />
+        <AIChat />
+        <Contact />
+      </main>
+      <footer className="border-t border-mist/10 py-6 text-center text-sm text-mist">
+        {t.footer}
+      </footer>
+    </div>
+  );
+}

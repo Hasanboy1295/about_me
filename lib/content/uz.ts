@@ -1,0 +1,157 @@
+import type { Content } from "../content-types";
+
+export const uz: Content = {
+  nav: [
+    { href: "#about", label: "Men haqimda" },
+    { href: "#tech", label: "Texnologiyalar" },
+    { href: "#experience", label: "Tajriba" },
+    { href: "#projects", label: "Loyihalar" },
+    { href: "#contact", label: "Aloqa" },
+  ],
+  hero: {
+    badge: "6+ yillik tajriba",
+    name: "Khasanboy Albert",
+    role: "Full-Stack Developer & AI Engineer",
+    sub: "Kengaytiriladigan web-ilovalar, backend tizimlar va AI-quvvatlangan mahsulotlarni quruvchi Full-Stack dasturchi. TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL API, ma'lumotlar bazalari va bulutli ishlanmalar bo'yicha kuchli tajriba.",
+    location: "Seoul, Janubiy Koreya",
+    cta1: "Loyihalarim",
+    cta2: "Aloqa",
+    chatTag: "Mening AI'imdan men haqimda so'rang — hammasini biladi.",
+    stats: [
+      { value: "6+", label: "yil tajriba" },
+      { value: "20+", label: "loyiha" },
+      { value: "4", label: "til" },
+    ],
+    langs: [
+      { code: "UZ", label: "O'zbek", level: "Ona tili" },
+      { code: "EN", label: "English", level: "Erkin" },
+      { code: "KO", label: "한국어", level: "Erkin" },
+      { code: "RU", label: "Русский", level: "Boshlang'ich" },
+    ],
+  },
+  about: {
+    title: "Men haqimda",
+    body: [
+      "Men 6+ yillik tajribaga ega Full-Stack dasturchiman. Kengaytiriladigan web-ilovalar, backend tizimlar va AI-quvvatlangan mahsulotlarni yarataman. TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL API, ma'lumotlar bazalari va bulutga asoslangan ishlanmalarda chuqur tajribaga egaman.",
+      "Ishlab chiqarishga tayyor arxitekturalarni loyihalash, CI/CD jarayonlarini qurish, LLM-ga asoslangan tizimlarni integratsiya qilish va ilovalar samaradorligini oshirish bilan shug'ullanaman. Agile jamoada samarali ishlayman va yangi texnologiyalarga tez moslashaman.",
+    ],
+  },
+  tech: {
+    title: "Texnologiyalar",
+    subtitle: "Har kuni ishlaydigan asosiy vositalar va texnologiyalar.",
+    groups: [
+      {
+        name: "Dasturlash tillari",
+        items: ["TypeScript", "JavaScript", "Node.js", "Python", "PHP", "Java"],
+      },
+      {
+        name: "Frameworklar",
+        items: ["FastAPI", "Express", "NestJS", "Django", "Next.js", "React", "Spring Boot"],
+      },
+      {
+        name: "Backend & Ma'lumotlar bazalari",
+        items: ["REST API", "GraphQL", "CRUD", "Redis", "Clean Architecture"],
+      },
+      {
+        name: "DevOps & Cloud",
+        items: ["Docker", "Kubernetes", "Terraform", "PM2", "Vercel", "CI/CD"],
+      },
+      {
+        name: "AI Engineering",
+        items: ["LLM Integration", "Agentic AI", "RAG", "OpenAI", "Cursor", "Claude", "Codex"],
+      },
+    ],
+  },
+  exp: {
+    title: "Ish tajribasi",
+    items: [
+      {
+        role: "Full-Stack Developer & AI Integration Engineer",
+        company: "INOFBEE",
+        period: "Mart 2024 — Hozir",
+        points: [
+          "Next.js, NestJS, FastAPI va React yordamida kengaytiriladigan full-stack ilovalar ishlab chiqdim.",
+          "Qayta foydalanuvchi frontend arxitektura va backend xizmatlarini qurdim.",
+          "Clean Architecture prinsiplari bilan REST va GraphQL API larni loyihaladim va integratsiya qildim.",
+          "Redis keshlash va backend optimizatsiyasi orqali API samaradorligini oshirdim.",
+          "Docker va Terraform bilan avtomatlashtirilgan CI/CD jarayonlarini qurdim.",
+          "LLM va agentic AI ish oqimlarini integratsiya qilib, muhandislik unumdorligini oshirdim.",
+        ],
+      },
+      {
+        role: "Full-Stack Developer",
+        company: "MiriCanvas",
+        period: "Sentyabr 2022 — Yanvar 2024",
+        points: [
+          "Next.js, React, NestJS va FastAPI bilan ishlab chiqarishga mo'ljallangan full-stack ilovalar yaratdim.",
+          "Kengaytiriladigan va qayta foydalanuvchi frontend komponentlar hamda backend xizmatlar qurdim.",
+          "Yuqori samarali backend xizmatlar bilan RESTful va GraphQL API larni loyihaladim.",
+          "Redis keshlash, ma'lumotlar bazasi optimizatsiyasi va asinxron ishlov berish orqali samaradorlikni oshirdim.",
+          "LLM va agentic AI ish oqimlarini integratsiya qilib, aqlli avtomatlashtirishni yo'lga qo'ydim.",
+        ],
+      },
+      {
+        role: "Backend Developer",
+        company: "CONTEC",
+        period: "Mart 2020 — Iyun 2022",
+        points: [
+          "Python, FastAPI, Node.js va NestJS bilan kengaytiriladigan backend xizmatlar va REST API larni loyihaladim.",
+          "Clean Architecture va SOLID prinsiplariga amal qiluvchi modulli arxitekturalar qurdim.",
+          "Ma'lumotlar bazalari, Redis keshlash va API samaradorligini optimizatsiya qildim.",
+          "Docker bilan xizmatlarni konteynerlash va avtomatlashtirilgan CI/CD ishlab chiqishni amalga oshirdim.",
+        ],
+      },
+    ],
+  },
+  projects: {
+    title: "Loyihalar",
+    view: "Barchasini ko'rish",
+    feat: "Asosiy loyihalarim",
+    items: [
+      {
+        name: "Python Error Analyzer",
+        url: "https://python-error-analyzer.vercel.app",
+        desc: "Python xatolarini tahlil qiluvchi va tez, aniq tushuntirish hamda yechimlar beruvchi AI-vositasi.",
+        tags: ["AI", "Python", "Developer Tool"],
+        category: "AI Vositasi",
+      },
+      {
+        name: "StaticEngine",
+        url: "https://staticengine.com",
+        desc: "AI-powered SaaS platform for generating and testing high-performing advertising creatives.",
+        tags: ["AI", "SaaS", "Full-Stack"],
+        category: "AI Platforma",
+      },
+      {
+        name: "TripOut",
+        url: "https://tripout.uz",
+        desc: "A full-stack travel platform designed to provide users with a modern web experience for discovering and managing travel-related services.",
+        tags: ["Full-Stack", "Travel", "API"],
+        category: "Veb-platforma",
+      },
+      {
+        name: "Mehrob.uz",
+        url: "https://apps.apple.com/uz/app/mehrob-fm/id1639298197",
+        desc: "A Flutter-based cross-platform mobile application with integrated backend services and complete user flows.",
+        tags: ["Flutter", "Mobile", "Backend"],
+        category: "Mobil ilova",
+      },
+    ],
+  },
+  contact: {
+    title: "Bog'lanish",
+    sub: "Xalqaro jamoalar bilan masofaviy AI/Full-Stack rollarga ochiqman. Xabar qoldiring yoki to'g'ridan-to'g'ri bog'laning.",
+    email: "jabborovhasan853@gmail.com",
+    phone: "+8210-57191295",
+    github: "https://github.com/Hasanboy1295",
+    linkedin: "https://www.linkedin.com/in/khasanboy-abdujabborov-3491a0247/",
+    website: "https://devicehub.uz",
+  },
+  chat: {
+    title: "AI'dan so'rang",
+    placeholder: "Ko'nikmalarim, tajribam yoki loyihalarim haqida so'rang...",
+    send: "Yuborish",
+    hint: "OpenAI tomonidan quvvatlanadi",
+  },
+  footer: "© 2026 Khasanboy Albert. Barcha huquqlar himoyalangan.",
+};
