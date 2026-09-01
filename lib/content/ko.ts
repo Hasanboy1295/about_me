@@ -23,9 +23,9 @@ export const ko: Content = {
       { value: "4", label: "언어" },
     ],
     langs: [
-      { code: "UZ", label: "O'zbek", level: "모국어" },
       { code: "EN", label: "English", level: "유창함" },
       { code: "KO", label: "한국어", level: "유창함" },
+      { code: "UZ", label: "O'zbek", level: "모국어" },
       { code: "RU", label: "Русский", level: "기초" },
     ],
   },

@@ -23,9 +23,9 @@ export const uz: Content = {
       { value: "4", label: "til" },
     ],
     langs: [
-      { code: "UZ", label: "O'zbek", level: "Ona tili" },
       { code: "EN", label: "English", level: "Erkin" },
       { code: "KO", label: "한국어", level: "Erkin" },
+      { code: "UZ", label: "O'zbek", level: "Ona tili" },
       { code: "RU", label: "Русский", level: "Boshlang'ich" },
     ],
   },

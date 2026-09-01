@@ -23,9 +23,9 @@ export const ru: Content = {
       { value: "4", label: "языка" },
     ],
     langs: [
-      { code: "UZ", label: "O'zbek", level: "Родной" },
       { code: "EN", label: "English", level: "Свободно" },
       { code: "KO", label: "한국어", level: "Свободно" },
+      { code: "UZ", label: "O'zbek", level: "Родной" },
       { code: "RU", label: "Русский", level: "Базовый" },
     ],
   },
