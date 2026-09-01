@@ -116,6 +116,13 @@ export const uz: Content = {
         category: "AI Vositasi",
       },
       {
+        name: "devicehub.uz",
+        url: "https://devicehub.uz",
+        desc: "Mahsulotlarni topish va sotib olish uchun full-stack e-commerce asosida qurilgan onlayn-do'kon platformasi.",
+        tags: ["Full-Stack", "E-commerce", "Store"],
+        category: "Veb-platforma",
+      },
+      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "AI-powered SaaS platform for generating and testing high-performing advertising creatives.",

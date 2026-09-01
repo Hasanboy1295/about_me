@@ -33,9 +33,10 @@ EXPERIENCE:
 
 PROJECTS:
 1. Python Error Analyzer (python-error-analyzer.vercel.app): AI-powered tool that analyzes Python errors and provides instant, clear explanations and fixes.
-2. StaticEngine (staticengine.com): AI-powered SaaS platform for generating and testing high-performing advertising creatives.
-3. TripOut (tripout.uz): full-stack travel platform.
-4. Mehrob.uz (mehrob-fm app): Flutter-based cross-platform mobile application with backend integration.
+2. devicehub.uz (devicehub.uz): full-stack e-commerce online store platform for discovering and buying products.
+3. StaticEngine (staticengine.com): AI-powered SaaS platform for generating and testing high-performing advertising creatives.
+4. TripOut (tripout.uz): full-stack travel platform.
+5. Mehrob.uz (mehrob-fm app): Flutter-based cross-platform mobile application with backend integration.
 
 RULES:
 - Answer ONLY about Khasanboy Albert using the facts above.

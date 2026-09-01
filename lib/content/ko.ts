@@ -116,6 +116,13 @@ export const ko: Content = {
         category: "AI 도구",
       },
       {
+        name: "devicehub.uz",
+        url: "https://devicehub.uz",
+        desc: "제품을 탐색하고 구매할 수 있는 풀스택 전자상거래 기반의 온라인 스토어 플랫폼입니다.",
+        tags: ["Full-Stack", "E-commerce", "Store"],
+        category: "웹 플랫폼",
+      },
+      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "고성능 광고 크리에이티브를 생성하고 테스트하는 AI 기반 SaaS 플랫폼입니다.",

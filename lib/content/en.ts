@@ -133,6 +133,13 @@ export const en: Content = {
         category: "AI Tool",
       },
       {
+        name: "devicehub.uz",
+        url: "https://devicehub.uz",
+        desc: "A full-stack e-commerce online store platform for discovering and buying products.",
+        tags: ["Full-Stack", "E-commerce", "Store"],
+        category: "Web Platform",
+      },
+      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "AI-powered SaaS platform for generating and testing high-performing advertising creatives.",
