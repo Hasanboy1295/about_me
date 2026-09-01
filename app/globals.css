@@ -7,41 +7,74 @@ html {
 }
 
 body {
-  background-color: #0b0f1a;
-  color: #e2e8f0;
+  background-color: #060609;
+  color: #e5e7eb;
   font-family: var(--font-inter), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: #ff5a3c;
-  color: #0b0f1a;
+  background: #d4af37;
+  color: #060609;
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #ff5a3c 0%, #ffb020 100%);
+  background: linear-gradient(135deg, #f5e7c1 0%, #d4af37 45%, #8a6d1f 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .glass {
-  background: rgba(17, 24, 39, 0.6);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(148, 163, 184, 0.15);
+  background: rgba(18, 18, 24, 0.65);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
 }
 
 .card {
-  background: linear-gradient(180deg, rgba(30, 41, 59, 0.5) 0%, rgba(15, 23, 42, 0.8) 100%);
-  border: 1px solid rgba(148, 163, 184, 0.12);
+  background: linear-gradient(180deg, rgba(26, 26, 34, 0.6) 0%, rgba(10, 10, 14, 0.9) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.12);
   border-radius: 1rem;
 }
 
 .grid-bg {
   background-image:
-    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+    linear-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 55, 0.05) 1px, transparent 1px);
   background-size: 56px 56px;
+}
+
+.gold-ring {
+  position: relative;
+}
+.gold-ring::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.6), rgba(212, 175, 55, 0) 40%, rgba(212, 175, 55, 0) 60%, rgba(212, 175, 55, 0.6));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.gold-ring:hover::before,
+.gold-ring-hover::before {
+  opacity: 1;
+}
+
+.animate-sheen {
+  background: linear-gradient(110deg, rgba(212, 175, 55, 0) 25%, rgba(245, 231, 193, 0.35) 50%, rgba(212, 175, 55, 0) 75%);
+  background-size: 200% 100%;
+  animation: sheen 3s ease-in-out infinite;
+}
+
+@keyframes sheen {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 }
 
 @keyframes float {

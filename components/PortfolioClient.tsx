@@ -32,7 +32,7 @@ export default function PortfolioClient() {
         <AIChat />
         <Contact />
       </main>
-      <footer className="border-t border-mist/10 py-6 text-center text-sm text-mist">
+      <footer className="border-t border-accent/10 py-6 text-center text-sm text-mist">
         {t.footer}
       </footer>
     </div>

@@ -5,10 +5,11 @@ export default function Projects() {
   const { t } = useLang();
   return (
     <section id="projects" className="relative py-24">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="relative mx-auto max-w-6xl px-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-widest text-accent">
+            <p className="flex items-center gap-3 text-sm font-semibold uppercase tracking-widest text-accent">
+              <span className="h-px w-8 bg-gradient-to-r from-accent to-transparent" />
               04 — {t.labels.work}
             </p>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
@@ -20,7 +21,7 @@ export default function Projects() {
             href="https://github.com/Hasanboy1295"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full border border-mist/30 px-5 py-2.5 text-sm font-semibold transition-colors hover:border-accent hover:text-accent"
+            className="rounded-full border border-accent/30 px-5 py-2.5 text-sm font-semibold text-accent2 transition-colors hover:border-accent hover:bg-accent/10"
           >
             {t.projects.view} →
           </a>
@@ -33,13 +34,13 @@ export default function Projects() {
               href={p.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group card relative flex flex-col overflow-hidden p-6 transition-transform duration-300 hover:-translate-y-1.5"
+              className="group card gold-ring relative flex flex-col overflow-hidden p-6 transition-transform duration-300 hover:-translate-y-1.5"
             >
-              <div className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-accent/10 blur-2xl transition-opacity group-hover:opacity-100" />
+              <div className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-accent/10 blur-2xl transition-opacity opacity-60 group-hover:opacity-100" />
               <span className="inline-flex w-fit rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent2">
                 {p.category}
               </span>
-              <h3 className="mt-4 font-display text-2xl font-bold group-hover:text-accent2">
+              <h3 className="mt-4 font-display text-2xl font-bold text-white group-hover:text-accent2">
                 {p.name}
               </h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-mist">
@@ -49,7 +50,7 @@ export default function Projects() {
                 {p.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-full border border-mist/15 bg-ink/40 px-2.5 py-1 text-xs text-mist"
+                    className="rounded-full border border-accent/15 bg-ink/60 px-2.5 py-1 text-xs text-mist"
                   >
                     {tag}
                   </span>

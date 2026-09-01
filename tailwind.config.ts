@@ -8,15 +8,20 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#0B0F1A",
-        surface: "#111827",
-        accent: "#FF5A3C",
-        accent2: "#FFB020",
-        mist: "#94A3B8",
+        ink: "#060609",
+        surface: "#0e0e13",
+        accent: "#D4AF37",
+        accent2: "#F5E7C1",
+        mist: "#9CA3AF",
+        goldSoft: "#B8962E",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],
         display: ["var(--font-space)", "serif"],
+      },
+      boxShadow: {
+        glow: "0 0 40px rgba(212, 175, 55, 0.18)",
+        "glow-lg": "0 0 70px rgba(212, 175, 55, 0.25)",
       },
     },
   },
