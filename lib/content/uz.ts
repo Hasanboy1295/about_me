@@ -138,6 +138,14 @@ export const uz: Content = {
       },
     ],
   },
+  labels: {
+    about: "Men haqimda",
+    skills: "Texnologiyalar",
+    experience: "Tajriba",
+    work: "Loyihalar",
+    ai: "AI",
+    contact: "Aloqa",
+  },
   contact: {
     title: "Bog'lanish",
     sub: "Xalqaro jamoalar bilan masofaviy AI/Full-Stack rollarga ochiqman. Xabar qoldiring yoki to'g'ridan-to'g'ri bog'laning.",
@@ -149,9 +157,15 @@ export const uz: Content = {
   },
   chat: {
     title: "AI'dan so'rang",
+    intro: "Khasanboy haqida — ko'nikmalari, tajribasi yoki loyihalari haqida istalgan narsani so'rang. Profili asosida javob beraman.",
     placeholder: "Ko'nikmalarim, tajribam yoki loyihalarim haqida so'rang...",
     send: "Yuborish",
     hint: "OpenAI tomonidan quvvatlanadi",
+    suggestions: [
+      "Qanday texnologiyalar bilan ishlaysiz?",
+      "Qanday loyihalar qurgansiz?",
+      "Qancha tajribangiz bor?",
+    ],
   },
   footer: "© 2026 Khasanboy Albert. Barcha huquqlar himoyalangan.",
 };

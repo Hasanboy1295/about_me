@@ -118,25 +118,33 @@ export const ko: Content = {
       {
         name: "StaticEngine",
         url: "https://staticengine.com",
-        desc: "AI-powered SaaS platform for generating and testing high-performing advertising creatives.",
+        desc: "고성능 광고 크리에이티브를 생성하고 테스트하는 AI 기반 SaaS 플랫폼입니다.",
         tags: ["AI", "SaaS", "Full-Stack"],
         category: "AI 플랫폼",
       },
       {
         name: "TripOut",
         url: "https://tripout.uz",
-        desc: "A full-stack travel platform designed to provide users with a modern web experience for discovering and managing travel-related services.",
+        desc: "현대적인 웹 경험을 제공하여 여행 관련 서비스를 발견하고 관리할 수 있는 풀스택 여행 플랫폼입니다.",
         tags: ["Full-Stack", "Travel", "API"],
         category: "웹 플랫폼",
       },
       {
         name: "Mehrob.uz",
         url: "https://apps.apple.com/uz/app/mehrob-fm/id1639298197",
-        desc: "A Flutter-based cross-platform mobile application with integrated backend services and complete user flows.",
+        desc: "백엔드 서비스와 완전한 사용자 흐름이 통합된 Flutter 기반 크로스플랫폼 모바일 애플리케이션입니다.",
         tags: ["Flutter", "Mobile", "Backend"],
         category: "모바일 앱",
       },
     ],
+  },
+  labels: {
+    about: "소개",
+    skills: "기술",
+    experience: "경력",
+    work: "프로젝트",
+    ai: "AI",
+    contact: "연락처",
   },
   contact: {
     title: "연락하기",
@@ -149,9 +157,15 @@ export const ko: Content = {
   },
   chat: {
     title: "AI에게 물어보기",
+    intro: "카산보이에 대해 무엇이든 물어보세요 — 기술, 경력, 프로젝트. 그의 프로필을 바탕으로 답변해 드립니다.",
     placeholder: "제 기술, 경력, 프로젝트에 대해 물어보세요...",
     send: "보내기",
     hint: "OpenAI 기반",
+    suggestions: [
+      "어떤 기술을 사용하시나요?",
+      "어떤 프로젝트를 만드셨나요?",
+      "경력이 얼마나 되나요?",
+    ],
   },
   footer: "© 2026 카산보이 알베르트. 모든 권리 보유.",
 };

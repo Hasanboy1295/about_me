@@ -7,7 +7,7 @@ export default function Experience() {
     <section id="experience" className="relative py-24">
       <div className="mx-auto max-w-6xl px-6">
         <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-          03 — Experience
+          03 — {t.labels.experience}
         </p>
         <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
           {t.exp.title}

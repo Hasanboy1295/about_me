@@ -1,4 +1,5 @@
 "use client";
+import { useEffect } from "react";
 import { useLang } from "@/lib/lang-context";
 import Navbar from "./Navbar";
 import Hero from "./Hero";
@@ -11,6 +12,14 @@ import Contact from "./Contact";
 
 export default function PortfolioClient() {
   const { t } = useLang();
+
+  useEffect(() => {
+    if (window.location.hash) {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="relative min-h-screen overflow-x-hidden">
       <Navbar />

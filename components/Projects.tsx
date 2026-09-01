@@ -9,11 +9,12 @@ export default function Projects() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-              04 — Work
+              04 — {t.labels.work}
             </p>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
               {t.projects.title}
             </h2>
+            <p className="mt-3 text-mist">{t.projects.feat}</p>
           </div>
           <a
             href="https://github.com/Hasanboy1295"

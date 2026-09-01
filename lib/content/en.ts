@@ -155,6 +155,14 @@ export const en: Content = {
       },
     ],
   },
+  labels: {
+    about: "About",
+    skills: "Skills",
+    experience: "Experience",
+    work: "Work",
+    ai: "AI",
+    contact: "Contact",
+  },
   contact: {
     title: "Get In Touch",
     sub: "I'm open to remote AI/Full-Stack roles with international teams. Leave a message or reach out directly.",
@@ -166,9 +174,15 @@ export const en: Content = {
   },
   chat: {
     title: "Ask my AI",
+    intro: "Ask me anything about Khasanboy — his skills, experience, or projects. I'll answer using his profile.",
     placeholder: "Ask me about my skills, experience, or projects...",
     send: "Send",
     hint: "Powered by OpenAI",
+    suggestions: [
+      "What technologies do you work with?",
+      "What projects have you built?",
+      "How much experience do you have?",
+    ],
   },
   footer: "© 2026 Khasanboy Albert. All rights reserved.",
 };

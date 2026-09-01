@@ -47,6 +47,14 @@ export interface Content {
   };
   exp: { title: string; items: Experience[] };
   projects: { title: string; view: string; feat: string; items: Project[] };
+  labels: {
+    about: string;
+    skills: string;
+    experience: string;
+    work: string;
+    ai: string;
+    contact: string;
+  };
   contact: {
     title: string;
     sub: string;
@@ -58,9 +66,11 @@ export interface Content {
   };
   chat: {
     title: string;
+    intro: string;
     placeholder: string;
     send: string;
     hint: string;
+    suggestions: string[];
   };
   footer: string;
 }

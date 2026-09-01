@@ -7,7 +7,7 @@ export default function Tech() {
     <section id="tech" className="relative py-24">
       <div className="mx-auto max-w-6xl px-6">
         <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-          02 — Skills
+          02 — {t.labels.skills}
         </p>
         <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
           {t.tech.title}

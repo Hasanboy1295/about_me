@@ -7,14 +7,8 @@ interface Msg {
   content: string;
 }
 
-const SUGGESTIONS_EN = [
-  "What technologies do you work with?",
-  "What projects have you built?",
-  "How much experience do you have?",
-];
-
 export default function AIChat() {
-  const { t, lang } = useLang();
+  const { t } = useLang();
   const [messages, setMessages] = useState<Msg[]>([]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
@@ -53,7 +47,7 @@ export default function AIChat() {
     <section id="chat" className="relative py-24">
       <div className="mx-auto max-w-3xl px-6">
         <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-          05 — AI
+          05 — {t.labels.ai}
         </p>
         <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
           {t.chat.title}
@@ -62,11 +56,7 @@ export default function AIChat() {
         <div className="card mt-8 flex h-[440px] flex-col overflow-hidden">
           <div className="flex-1 space-y-4 overflow-y-auto p-5">
             {messages.length === 0 && (
-              <div className="text-sm text-mist">
-                {lang === "en"
-                  ? "Ask me anything about Khasanboy — his skills, experience, or projects. I'll answer using his profile."
-                  : t.chat.hint}
-              </div>
+              <div className="text-sm text-mist">{t.chat.intro}</div>
             )}
             {messages.map((m, i) => (
               <div
@@ -100,7 +90,7 @@ export default function AIChat() {
 
           {messages.length === 0 && (
             <div className="flex flex-wrap gap-2 px-5 pb-3">
-              {SUGGESTIONS_EN.map((s) => (
+              {t.chat.suggestions.map((s) => (
                 <button
                   key={s}
                   onClick={() => send(s)}

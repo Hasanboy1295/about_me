@@ -16,7 +16,7 @@ export default function Contact() {
       <div className="pointer-events-none absolute left-1/2 top-0 h-64 w-96 -translate-x-1/2 rounded-full bg-accent/10 blur-[100px]" />
       <div className="relative mx-auto max-w-6xl px-6">
         <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-          05 — Contact
+          06 — {t.labels.contact}
         </p>
         <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
           {c.title}

@@ -118,25 +118,33 @@ export const ru: Content = {
       {
         name: "StaticEngine",
         url: "https://staticengine.com",
-        desc: "AI-powered SaaS platform for generating and testing high-performing advertising creatives.",
+        desc: "AI-платформа SaaS для генерации и тестирования высокоэффективных рекламных креативов.",
         tags: ["AI", "SaaS", "Full-Stack"],
         category: "AI Платформа",
       },
       {
         name: "TripOut",
         url: "https://tripout.uz",
-        desc: "A full-stack travel platform designed to provide users with a modern web experience for discovering and managing travel-related services.",
+        desc: "Полнофункциональная платформа для путешествий с современным веб-интерфейсом для поиска и управления туристическими услугами.",
         tags: ["Full-Stack", "Travel", "API"],
         category: "Веб-платформа",
       },
       {
         name: "Mehrob.uz",
         url: "https://apps.apple.com/uz/app/mehrob-fm/id1639298197",
-        desc: "A Flutter-based cross-platform mobile application with integrated backend services and complete user flows.",
+        desc: "Кроссплатформенное мобильное приложение на Flutter с интегрированными бэкенд-сервисами и полными пользовательскими сценариями.",
         tags: ["Flutter", "Mobile", "Backend"],
         category: "Мобильное приложение",
       },
     ],
+  },
+  labels: {
+    about: "Обо мне",
+    skills: "Технологии",
+    experience: "Опыт",
+    work: "Проекты",
+    ai: "AI",
+    contact: "Контакты",
   },
   contact: {
     title: "Связаться",
@@ -149,9 +157,15 @@ export const ru: Content = {
   },
   chat: {
     title: "Спросить AI",
+    intro: "Спросите меня о Хасанбое — его навыках, опыте или проектах. Я отвечу на основе его профиля.",
     placeholder: "Спросите о моих навыках, опыте или проектах...",
     send: "Отправить",
     hint: "Работает на OpenAI",
+    suggestions: [
+      "С какими технологиями вы работаете?",
+      "Какие проекты вы создали?",
+      "Сколько у вас опыта?",
+    ],
   },
   footer: "© 2026 Хасанбой Альберт. Все права защищены.",
 };
