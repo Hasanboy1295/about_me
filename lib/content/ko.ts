@@ -36,30 +36,163 @@ export const ko: Content = {
       "프로덕션 환경에 적합한 아키텍처 설계, CI/CD 파이프라인 구축, LLM 기반 시스템 통합, 애플리케이션 성능 및 안정성 향상을 담당하고 있습니다. Agile 팀에서 효과적으로 협업하며 새로운 기술에 빠르게 적응합니다.",
     ],
   },
-  tech: {
+    tech: {
     title: "기술",
     subtitle: "매일 사용하는 핵심 도구와 기술입니다.",
     groups: [
       {
         name: "프로그래밍 언어",
-        items: ["TypeScript", "JavaScript", "Node.js", "Python", "PHP", "Java"],
+        items: [
+          "TypeScript",
+          "JavaScript",
+          "Python",
+          "Java",
+          "PHP"
+        ],
       },
       {
-        name: "프레임워크",
-        items: ["FastAPI", "Express", "NestJS", "Django", "Next.js", "React", "Spring Boot"],
+        name: "프론트엔드",
+        items: [
+          "React",
+          "Next.js",
+          "Redux",
+          "Tailwind CSS",
+          "Material UI",
+          "HTML5",
+          "CSS3",
+          "Responsive Design",
+          "Web Performance"
+        ],
       },
       {
-        name: "백엔드 & 데이터베이스",
-        items: ["REST API", "GraphQL", "CRUD", "Redis", "Clean Architecture"],
+        name: "백엔드 & API",
+        items: [
+          "Node.js",
+          "Express.js",
+          "NestJS",
+          "FastAPI",
+          "Django",
+          "REST API",
+          "GraphQL",
+          "WebSockets",
+          "Authentication & Authorization",
+          "OAuth 2.0",
+          "JWT",
+          "API Integration",
+          "Microservices",
+          "CRUD",
+          "Clean Architecture"
+        ],
       },
       {
-        name: "DevOps & 클라우드",
-        items: ["Docker", "Kubernetes", "Terraform", "PM2", "Vercel", "CI/CD"],
+        name: "데이터베이스",
+        items: [
+          "PostgreSQL",
+          "MongoDB",
+          "MySQL",
+          "Redis",
+          "Mongoose",
+          "Prisma",
+          "SQL",
+          "Database Design",
+          "Database Optimization"
+        ],
       },
       {
         name: "AI 엔지니어링",
-        items: ["LLM Integration", "Agentic AI", "RAG", "OpenAI", "Cursor", "Claude", "Codex"],
+        items: [
+          "LLM Integration",
+          "OpenAI API",
+          "Claude API",
+          "RAG",
+          "Agentic AI",
+          "AI Agents",
+          "Function Calling / Tool Calling",
+          "Prompt Engineering",
+          "Embeddings",
+          "Vector Search",
+          "AI API Integration",
+          "Streaming",
+          "Structured Outputs",
+          "AI Workflows",
+          "Model Evaluation",
+          "Bayesian Optimization",
+          "Active Learning"
+        ],
       },
+      {
+        name: "DevOps & 클라우드",
+        items: [
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "EC2",
+          "S3",
+          "Lightsail",
+          "Nginx",
+          "PM2",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "Vercel",
+          "Linux",
+          "SSL/HTTPS",
+          "Cloud Deployment"
+        ],
+      },
+      {
+        name: "검색 & 데이터",
+        items: [
+          "Elasticsearch",
+          "OpenSearch",
+          "Full-Text Search",
+          "Faceted Search",
+          "Vector Search",
+          "Search Indexing"
+        ],
+      },
+      {
+        name: "모바일 개발",
+        items: [
+          "Flutter",
+          "Dart",
+          "Firebase",
+          "Firebase Authentication",
+          "Firestore",
+          "REST API Integration",
+          "Android",
+          "iOS"
+        ],
+      },
+      {
+        name: "인증 & 보안",
+        items: [
+          "JWT",
+          "OAuth 2.0",
+          "Auth0",
+          "Role-Based Access Control",
+          "API Security",
+          "Password Hashing",
+          "CORS",
+          "HTTPS",
+          "Secure API Design"
+        ],
+      },
+      {
+        name: "도구 & 엔지니어링",
+        items: [
+          "Git",
+          "GitHub",
+          "VS Code",
+          "Postman",
+          "MongoDB Compass",
+          "Swagger / OpenAPI",
+          "npm",
+          "Linux",
+          "Debugging",
+          "Code Review"
+        ],
+      }
     ],
   },
   exp: {

@@ -36,30 +36,163 @@ export const uz: Content = {
       "Ishlab chiqarishga tayyor arxitekturalarni loyihalash, CI/CD jarayonlarini qurish, LLM-ga asoslangan tizimlarni integratsiya qilish va ilovalar samaradorligini oshirish bilan shug'ullanaman. Agile jamoada samarali ishlayman va yangi texnologiyalarga tez moslashaman.",
     ],
   },
-  tech: {
+    tech: {
     title: "Texnologiyalar",
     subtitle: "Har kuni ishlaydigan asosiy vositalar va texnologiyalar.",
     groups: [
       {
         name: "Dasturlash tillari",
-        items: ["TypeScript", "JavaScript", "Node.js", "Python", "PHP", "Java"],
+        items: [
+          "TypeScript",
+          "JavaScript",
+          "Python",
+          "Java",
+          "PHP"
+        ],
       },
       {
-        name: "Frameworklar",
-        items: ["FastAPI", "Express", "NestJS", "Django", "Next.js", "React", "Spring Boot"],
+        name: "Frontend",
+        items: [
+          "React",
+          "Next.js",
+          "Redux",
+          "Tailwind CSS",
+          "Material UI",
+          "HTML5",
+          "CSS3",
+          "Responsive Design",
+          "Web Performance"
+        ],
       },
       {
-        name: "Backend & Ma'lumotlar bazalari",
-        items: ["REST API", "GraphQL", "CRUD", "Redis", "Clean Architecture"],
+        name: "Backend va API",
+        items: [
+          "Node.js",
+          "Express.js",
+          "NestJS",
+          "FastAPI",
+          "Django",
+          "REST API",
+          "GraphQL",
+          "WebSockets",
+          "Authentication & Authorization",
+          "OAuth 2.0",
+          "JWT",
+          "API Integration",
+          "Microservices",
+          "CRUD",
+          "Clean Architecture"
+        ],
       },
       {
-        name: "DevOps & Cloud",
-        items: ["Docker", "Kubernetes", "Terraform", "PM2", "Vercel", "CI/CD"],
+        name: "Ma'lumotlar bazalari",
+        items: [
+          "PostgreSQL",
+          "MongoDB",
+          "MySQL",
+          "Redis",
+          "Mongoose",
+          "Prisma",
+          "SQL",
+          "Database Design",
+          "Database Optimization"
+        ],
       },
       {
         name: "AI Engineering",
-        items: ["LLM Integration", "Agentic AI", "RAG", "OpenAI", "Cursor", "Claude", "Codex"],
+        items: [
+          "LLM Integration",
+          "OpenAI API",
+          "Claude API",
+          "RAG",
+          "Agentic AI",
+          "AI Agents",
+          "Function Calling / Tool Calling",
+          "Prompt Engineering",
+          "Embeddings",
+          "Vector Search",
+          "AI API Integration",
+          "Streaming",
+          "Structured Outputs",
+          "AI Workflows",
+          "Model Evaluation",
+          "Bayesian Optimization",
+          "Active Learning"
+        ],
       },
+      {
+        name: "DevOps va Cloud",
+        items: [
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "EC2",
+          "S3",
+          "Lightsail",
+          "Nginx",
+          "PM2",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "Vercel",
+          "Linux",
+          "SSL/HTTPS",
+          "Cloud Deployment"
+        ],
+      },
+      {
+        name: "Qidiruv va ma'lumotlar",
+        items: [
+          "Elasticsearch",
+          "OpenSearch",
+          "Full-Text Search",
+          "Faceted Search",
+          "Vector Search",
+          "Search Indexing"
+        ],
+      },
+      {
+        name: "Mobil ishlanma",
+        items: [
+          "Flutter",
+          "Dart",
+          "Firebase",
+          "Firebase Authentication",
+          "Firestore",
+          "REST API Integration",
+          "Android",
+          "iOS"
+        ],
+      },
+      {
+        name: "Autentifikatsiya va xavfsizlik",
+        items: [
+          "JWT",
+          "OAuth 2.0",
+          "Auth0",
+          "Role-Based Access Control",
+          "API Security",
+          "Password Hashing",
+          "CORS",
+          "HTTPS",
+          "Secure API Design"
+        ],
+      },
+      {
+        name: "Vositalar va muhandislik",
+        items: [
+          "Git",
+          "GitHub",
+          "VS Code",
+          "Postman",
+          "MongoDB Compass",
+          "Swagger / OpenAPI",
+          "npm",
+          "Linux",
+          "Debugging",
+          "Code Review"
+        ],
+      }
     ],
   },
   exp: {

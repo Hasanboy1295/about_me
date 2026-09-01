@@ -36,46 +36,163 @@ export const en: Content = {
       "I design production-ready architectures, build CI/CD pipelines, integrate LLM-based systems, and improve application performance and reliability. I work effectively in Agile teams and adapt quickly to new technologies, tools, and environments.",
     ],
   },
-  tech: {
+    tech: {
     title: "Skills & Technologies",
     subtitle: "Core tools and technologies I work with daily.",
     groups: [
       {
         name: "Programming Languages",
-        items: ["TypeScript", "JavaScript", "Node.js", "Python", "PHP", "Java"],
-      },
-      {
-        name: "Frameworks",
         items: [
-          "FastAPI",
-          "Express",
-          "NestJS",
-          "Django",
-          "Next.js",
-          "React",
-          "Spring Boot",
+          "TypeScript",
+          "JavaScript",
+          "Python",
+          "Java",
+          "PHP"
         ],
       },
       {
-        name: "Backend & Databases",
-        items: ["REST API", "GraphQL", "CRUD", "Redis", "Clean Architecture"],
+        name: "Frontend",
+        items: [
+          "React",
+          "Next.js",
+          "Redux",
+          "Tailwind CSS",
+          "Material UI",
+          "HTML5",
+          "CSS3",
+          "Responsive Design",
+          "Web Performance"
+        ],
       },
       {
-        name: "DevOps & Cloud",
-        items: ["Docker", "Kubernetes", "Terraform", "PM2", "Vercel", "CI/CD"],
+        name: "Backend & API",
+        items: [
+          "Node.js",
+          "Express.js",
+          "NestJS",
+          "FastAPI",
+          "Django",
+          "REST API",
+          "GraphQL",
+          "WebSockets",
+          "Authentication & Authorization",
+          "OAuth 2.0",
+          "JWT",
+          "API Integration",
+          "Microservices",
+          "CRUD",
+          "Clean Architecture"
+        ],
+      },
+      {
+        name: "Databases",
+        items: [
+          "PostgreSQL",
+          "MongoDB",
+          "MySQL",
+          "Redis",
+          "Mongoose",
+          "Prisma",
+          "SQL",
+          "Database Design",
+          "Database Optimization"
+        ],
       },
       {
         name: "AI Engineering",
         items: [
           "LLM Integration",
-          "Agentic AI",
+          "OpenAI API",
+          "Claude API",
           "RAG",
-          "OpenAI",
-          "Cursor",
-          "Claude",
-          "Codex",
+          "Agentic AI",
+          "AI Agents",
+          "Function Calling / Tool Calling",
+          "Prompt Engineering",
+          "Embeddings",
+          "Vector Search",
+          "AI API Integration",
+          "Streaming",
+          "Structured Outputs",
+          "AI Workflows",
+          "Model Evaluation",
+          "Bayesian Optimization",
+          "Active Learning"
         ],
       },
+      {
+        name: "DevOps & Cloud",
+        items: [
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "EC2",
+          "S3",
+          "Lightsail",
+          "Nginx",
+          "PM2",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "Vercel",
+          "Linux",
+          "SSL/HTTPS",
+          "Cloud Deployment"
+        ],
+      },
+      {
+        name: "Search & Data",
+        items: [
+          "Elasticsearch",
+          "OpenSearch",
+          "Full-Text Search",
+          "Faceted Search",
+          "Vector Search",
+          "Search Indexing"
+        ],
+      },
+      {
+        name: "Mobile Development",
+        items: [
+          "Flutter",
+          "Dart",
+          "Firebase",
+          "Firebase Authentication",
+          "Firestore",
+          "REST API Integration",
+          "Android",
+          "iOS"
+        ],
+      },
+      {
+        name: "Authentication & Security",
+        items: [
+          "JWT",
+          "OAuth 2.0",
+          "Auth0",
+          "Role-Based Access Control",
+          "API Security",
+          "Password Hashing",
+          "CORS",
+          "HTTPS",
+          "Secure API Design"
+        ],
+      },
+      {
+        name: "Tools & Engineering",
+        items: [
+          "Git",
+          "GitHub",
+          "VS Code",
+          "Postman",
+          "MongoDB Compass",
+          "Swagger / OpenAPI",
+          "npm",
+          "Linux",
+          "Debugging",
+          "Code Review"
+        ],
+      }
     ],
   },
   exp: {

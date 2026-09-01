@@ -36,30 +36,163 @@ export const ru: Content = {
       "Проектирую производственные архитектуры, строю CI/CD пайплайны, интегрирую LLM-системы и повышаю производительность приложений. Эффективно работаю в Agile-командах и быстро адаптируюсь к новым технологиям.",
     ],
   },
-  tech: {
+    tech: {
     title: "Технологии",
     subtitle: "Основные инструменты и технологии, с которыми я работаю ежедневно.",
     groups: [
       {
         name: "Языки программирования",
-        items: ["TypeScript", "JavaScript", "Node.js", "Python", "PHP", "Java"],
+        items: [
+          "TypeScript",
+          "JavaScript",
+          "Python",
+          "Java",
+          "PHP"
+        ],
       },
       {
-        name: "Фреймворки",
-        items: ["FastAPI", "Express", "NestJS", "Django", "Next.js", "React", "Spring Boot"],
+        name: "Frontend",
+        items: [
+          "React",
+          "Next.js",
+          "Redux",
+          "Tailwind CSS",
+          "Material UI",
+          "HTML5",
+          "CSS3",
+          "Responsive Design",
+          "Web Performance"
+        ],
       },
       {
-        name: "Backend и базы данных",
-        items: ["REST API", "GraphQL", "CRUD", "Redis", "Clean Architecture"],
+        name: "Backend и API",
+        items: [
+          "Node.js",
+          "Express.js",
+          "NestJS",
+          "FastAPI",
+          "Django",
+          "REST API",
+          "GraphQL",
+          "WebSockets",
+          "Authentication & Authorization",
+          "OAuth 2.0",
+          "JWT",
+          "API Integration",
+          "Microservices",
+          "CRUD",
+          "Clean Architecture"
+        ],
       },
       {
-        name: "DevOps и облако",
-        items: ["Docker", "Kubernetes", "Terraform", "PM2", "Vercel", "CI/CD"],
+        name: "Базы данных",
+        items: [
+          "PostgreSQL",
+          "MongoDB",
+          "MySQL",
+          "Redis",
+          "Mongoose",
+          "Prisma",
+          "SQL",
+          "Database Design",
+          "Database Optimization"
+        ],
       },
       {
         name: "AI инженерия",
-        items: ["LLM Integration", "Agentic AI", "RAG", "OpenAI", "Cursor", "Claude", "Codex"],
+        items: [
+          "LLM Integration",
+          "OpenAI API",
+          "Claude API",
+          "RAG",
+          "Agentic AI",
+          "AI Agents",
+          "Function Calling / Tool Calling",
+          "Prompt Engineering",
+          "Embeddings",
+          "Vector Search",
+          "AI API Integration",
+          "Streaming",
+          "Structured Outputs",
+          "AI Workflows",
+          "Model Evaluation",
+          "Bayesian Optimization",
+          "Active Learning"
+        ],
       },
+      {
+        name: "DevOps и облако",
+        items: [
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "EC2",
+          "S3",
+          "Lightsail",
+          "Nginx",
+          "PM2",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "Vercel",
+          "Linux",
+          "SSL/HTTPS",
+          "Cloud Deployment"
+        ],
+      },
+      {
+        name: "Поиск и данные",
+        items: [
+          "Elasticsearch",
+          "OpenSearch",
+          "Full-Text Search",
+          "Faceted Search",
+          "Vector Search",
+          "Search Indexing"
+        ],
+      },
+      {
+        name: "Мобильная разработка",
+        items: [
+          "Flutter",
+          "Dart",
+          "Firebase",
+          "Firebase Authentication",
+          "Firestore",
+          "REST API Integration",
+          "Android",
+          "iOS"
+        ],
+      },
+      {
+        name: "Аутентификация и безопасность",
+        items: [
+          "JWT",
+          "OAuth 2.0",
+          "Auth0",
+          "Role-Based Access Control",
+          "API Security",
+          "Password Hashing",
+          "CORS",
+          "HTTPS",
+          "Secure API Design"
+        ],
+      },
+      {
+        name: "Инструменты и инжиниринг",
+        items: [
+          "Git",
+          "GitHub",
+          "VS Code",
+          "Postman",
+          "MongoDB Compass",
+          "Swagger / OpenAPI",
+          "npm",
+          "Linux",
+          "Debugging",
+          "Code Review"
+        ],
+      }
     ],
   },
   exp: {

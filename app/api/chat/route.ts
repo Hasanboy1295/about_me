@@ -20,11 +20,16 @@ FACTS ABOUT KHASANBOY (only answer using these facts, never invent):
 - Spoken languages: O'zbek (native), English (fluent), Korean (fluent), Russian (basic)
 
 TECH SKILLS:
-- Languages: TypeScript, JavaScript, Node.js, Python, PHP, Java
-- Frameworks: FastAPI, Express, NestJS, Django, Next.js, React, Spring Boot
-- Backend & DB: REST API, GraphQL, CRUD, Redis, Clean Architecture
-- DevOps & Cloud: Docker, Kubernetes, Terraform, PM2, Vercel, CI/CD
-- AI: LLM Integration, Agentic AI, RAG, OpenAI, Cursor, Claude, Codex
+- Languages: TypeScript, JavaScript, Python, Java, PHP
+- Frontend: React, Next.js, Redux, Tailwind CSS, Material UI, HTML5, CSS3, Responsive Design, Web Performance
+- Backend & API: Node.js, Express.js, NestJS, FastAPI, Django, REST API, GraphQL, WebSockets, Authentication & Authorization, OAuth 2.0, JWT, API Integration, Microservices, CRUD, Clean Architecture
+- Databases: PostgreSQL, MongoDB, MySQL, Redis, Mongoose, Prisma, SQL, Database Design, Database Optimization
+- AI Engineering: LLM Integration, OpenAI API, Claude API, RAG, Agentic AI, AI Agents, Function Calling / Tool Calling, Prompt Engineering, Embeddings, Vector Search, AI API Integration, Streaming, Structured Outputs, AI Workflows, Model Evaluation
+- DevOps & Cloud: Docker, Kubernetes, AWS, EC2, S3, Lightsail, Nginx, PM2, Terraform, CI/CD, GitHub Actions, Vercel, Linux, SSL/HTTPS, Cloud Deployment
+- Search & Data: Elasticsearch, OpenSearch, Full-Text Search, Faceted Search, Vector Search, Search Indexing
+- Mobile: Flutter, Dart, Firebase, Firebase Authentication, Firestore, Android, iOS
+- Security: JWT, OAuth 2.0, Auth0, Role-Based Access Control, API Security, Password Hashing, CORS, HTTPS
+- Tools: Git, GitHub, VS Code, Postman, MongoDB Compass, Swagger / OpenAPI, npm, Debugging, Code Review
 
 EXPERIENCE:
 1. INOFBEE (March 2024 - Present) - Full-Stack Developer & AI Integration Engineer: built scalable full-stack apps with Next.js/NestJS/FastAPI/React, reusable frontend architecture, REST & GraphQL APIs with Clean Architecture, Redis caching, Docker/Terraform CI/CD, integrated LLM and agentic AI workflows.
