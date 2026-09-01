@@ -11,8 +11,8 @@ export const en: Content = {
   hero: {
     badge: "6+ years of experience",
     name: "Khasanboy Albert",
-    role: "Full-Stack Developer & AI Engineer",
-    sub: "Full-Stack engineer building scalable web apps, backend systems, and AI-powered products. Strong expertise in TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL APIs, databases, and cloud-native development.",
+    role: "AI Engineer & Full-Stack Developer",
+    sub: "AI & Full-Stack Engineer building AI-powered products, scalable web applications, SaaS platforms, and production-ready backend systems. Specialized in LLM integrations, AI agents, RAG, TypeScript, React, Next.js, Node.js, Python, AWS, and cloud-native development.",
     location: "Seoul, South Korea",
     cta1: "My Projects",
     cta2: "Contact Me",
@@ -32,11 +32,13 @@ export const en: Content = {
   about: {
     title: "About Me",
     body: [
-      "I am a Full-Stack Developer with 6+ years of experience building scalable web applications, backend systems, and AI-powered products. I have deep expertise in TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL APIs, databases, and cloud-native development.",
-      "I design production-ready architectures, build CI/CD pipelines, integrate LLM-based systems, and improve application performance and reliability. I work effectively in Agile teams and adapt quickly to new technologies, tools, and environments.",
+      "I am a Full-Stack Engineer with 6+ years of experience building scalable web applications, backend systems, SaaS platforms, and AI-powered products.",
+      "My core expertise includes TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Python, REST and GraphQL APIs, PostgreSQL, MongoDB, Redis, and cloud-native development with AWS and Docker.",
+      "I design production-ready architectures, build reliable APIs and CI/CD pipelines, integrate LLMs and AI agents, and develop RAG and API-driven AI solutions. I also focus on application performance, security, scalability, and maintainable code.",
+      "I’m comfortable working across the entire stack—from frontend interfaces and backend architecture to databases, cloud infrastructure, and AI integrations. I work effectively in Agile teams, communicate clearly, and adapt quickly to new technologies and technical challenges."
     ],
   },
-    tech: {
+  tech: {
     title: "Skills & Technologies",
     subtitle: "Core tools and technologies I work with daily.",
     groups: [

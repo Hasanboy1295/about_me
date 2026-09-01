@@ -11,8 +11,8 @@ export const ko: Content = {
   hero: {
     badge: "6년+ 경력",
     name: "카산보이 알베르트",
-    role: "Full-Stack 개발자 & AI 엔지니어",
-    sub: "확장 가능한 웹 애플리케이션, 백엔드 시스템, AI 제품을 구축하는 Full-Stack 엔지니어입니다. TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL API, 데이터베이스, 클라우드 개발에 깊은 전문성을 갖추고 있습니다.",
+    role: "AI 엔지니어 & 풀스택 개발자",
+    sub: "AI 기반 제품, 확장 가능한 웹 애플리케이션, SaaS 플랫폼, 프로덕션용 백엔드 시스템을 구축하는 AI & 풀스택 엔지니어입니다. LLM 통합, AI 에이전트, RAG, TypeScript, React, Next.js, Node.js, Python, AWS 및 클라우드 개발에 특화되어 있습니다.",
     location: "서울, 대한민국",
     cta1: "내 프로젝트",
     cta2: "연락처",
@@ -32,11 +32,13 @@ export const ko: Content = {
   about: {
     title: "소개",
     body: [
-      "저는 6개 이상의 경력을 가진 Full-Stack 개발자입니다. 확장 가능한 웹 애플리케이션, 백엔드 시스템, AI 기반 제품을 구축합니다. TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL API, 데이터베이스, 클라우드 개발에 깊은 경험을 가지고 있습니다.",
-      "프로덕션 환경에 적합한 아키텍처 설계, CI/CD 파이프라인 구축, LLM 기반 시스템 통합, 애플리케이션 성능 및 안정성 향상을 담당하고 있습니다. Agile 팀에서 효과적으로 협업하며 새로운 기술에 빠르게 적응합니다.",
+      "저는 6년 이상의 경력을 가진 풀스택 엔지니어로, 확장 가능한 웹 애플리케이션, 백엔드 시스템, SaaS 플랫폼, AI 기반 제품을 구축합니다.",
+      "핵심 전문 분야는 TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Python, REST 및 GraphQL API, PostgreSQL, MongoDB, Redis, 그리고 AWS와 Docker를 활용한 클라우드 네이티브 개발입니다.",
+      "프로덕션에 적합한 아키텍처 설계, 안정적인 API와 CI/CD 파이프라인 구축, LLM 및 AI 에이전트 통합, RAG와 API 기반 AI 솔루션 개발을 담당합니다. 또한 애플리케이션 성능, 보안, 확장성, 유지보수 가능한 코드에 집중합니다.",
+      "프론트엔드 인터페이스부터 백엔드 아키텍처, 데이터베이스, 클라우드 인프라, AI 통합까지 전체 스택 전반에 걸쳐 편안하게 작업합니다. Agile 팀에서 효과적으로 협업하며 명확하게 소통하고 새로운 기술과 기술적 과제에 빠르게 적응합니다."
     ],
   },
-    tech: {
+  tech: {
     title: "기술",
     subtitle: "매일 사용하는 핵심 도구와 기술입니다.",
     groups: [

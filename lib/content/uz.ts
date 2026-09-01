@@ -11,8 +11,8 @@ export const uz: Content = {
   hero: {
     badge: "6+ yillik tajriba",
     name: "Khasanboy Albert",
-    role: "Full-Stack Developer & AI Engineer",
-    sub: "Kengaytiriladigan web-ilovalar, backend tizimlar va AI-quvvatlangan mahsulotlarni quruvchi Full-Stack dasturchi. TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL API, ma'lumotlar bazalari va bulutli ishlanmalar bo'yicha kuchli tajriba.",
+    role: "AI muhandisi va Full-Stack Developer",
+    sub: "AI-quvvatlangan mahsulotlar, kengaytiriladigan web-ilovalar, SaaS platformalar va ishlab chiqarishga tayyor backend tizimlarni quruvchi AI va Full-Stack muhandis. LLM integratsiyalari, AI agentlar, RAG, TypeScript, React, Next.js, Node.js, Python, AWS va bulutga asoslangan ishlanmalarga ixtisoslashgan.",
     location: "Seoul, Janubiy Koreya",
     cta1: "Loyihalarim",
     cta2: "Aloqa",
@@ -32,11 +32,13 @@ export const uz: Content = {
   about: {
     title: "Men haqimda",
     body: [
-      "Men 6+ yillik tajribaga ega Full-Stack dasturchiman. Kengaytiriladigan web-ilovalar, backend tizimlar va AI-quvvatlangan mahsulotlarni yarataman. TypeScript, React, Next.js, Node.js, NestJS, Python, REST/GraphQL API, ma'lumotlar bazalari va bulutga asoslangan ishlanmalarda chuqur tajribaga egaman.",
-      "Ishlab chiqarishga tayyor arxitekturalarni loyihalash, CI/CD jarayonlarini qurish, LLM-ga asoslangan tizimlarni integratsiya qilish va ilovalar samaradorligini oshirish bilan shug'ullanaman. Agile jamoada samarali ishlayman va yangi texnologiyalarga tez moslashaman.",
+      "Men 6+ yillik tajribaga ega Full-Stack muhandisiman. Kengaytiriladigan web-ilovalar, backend tizimlar, SaaS platformalar va AI-quvvatlangan mahsulotlarni yarataman.",
+      "Asosiy tajribam TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Python, REST va GraphQL API, PostgreSQL, MongoDB, Redis hamda AWS va Docker bilan bulutga asoslangan ishlanmalarni o‘z ichiga oladi.",
+      "Ishlab chiqarishga tayyor arxitekturalarni loyihalayman, ishonchli API va CI/CD quvurlarini quraman, LLM va AI agentlarni integratsiya qilaman, RAG va API-ga asoslangan AI yechimlarini ishlab chiqaman. Shuningdek, ilova samaradorligi, xavfsizligi, kengayuvchanligi va qulay saqlanadigan kodga e’tibor qarataman.",
+      "Butun stek bo‘ylab — frontend interfeyslardan backend arxitektura, ma’lumotlar bazalari, bulut infratuzilmasi va AI integratsiyalarigacha — qulay ishlayman. Agile jamoalarda samarali ishlayman, aniq muloqot qilaman va yangi texnologiyalar hamda texnik vazifalarga tez moslashaman."
     ],
   },
-    tech: {
+  tech: {
     title: "Texnologiyalar",
     subtitle: "Har kuni ishlaydigan asosiy vositalar va texnologiyalar.",
     groups: [
