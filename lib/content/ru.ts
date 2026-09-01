@@ -109,20 +109,6 @@ export const ru: Content = {
     feat: "Мои основные проекты",
     items: [
       {
-        name: "Python Error Analyzer",
-        url: "https://python-error-analyzer.vercel.app",
-        desc: "AI-инструмент, который анализирует ошибки Python и даёт мгновенные понятные объяснения и решения.",
-        tags: ["AI", "Python", "Developer Tool"],
-        category: "AI Инструмент",
-      },
-      {
-        name: "devicehub.uz",
-        url: "https://devicehub.uz",
-        desc: "Полнофункциональная платформа интернет-магазина на базе full-stack e-commerce для поиска и покупки товаров.",
-        tags: ["Full-Stack", "E-commerce", "Store"],
-        category: "Веб-платформа",
-      },
-      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "AI-платформа SaaS для генерации и тестирования высокоэффективных рекламных креативов.",
@@ -130,10 +116,24 @@ export const ru: Content = {
         category: "AI Платформа",
       },
       {
+        name: "Python Error Analyzer",
+        url: "https://python-error-analyzer.vercel.app",
+        desc: "AI-инструмент, который анализирует ошибки Python и даёт мгновенные понятные объяснения и решения.",
+        tags: ["AI", "Python", "Developer Tool"],
+        category: "AI Инструмент",
+      },
+      {
         name: "TripOut",
         url: "https://tripout.uz",
         desc: "Полнофункциональная платформа для путешествий с современным веб-интерфейсом для поиска и управления туристическими услугами.",
         tags: ["Full-Stack", "Travel", "API"],
+        category: "Веб-платформа",
+      },
+      {
+        name: "devicehub.uz",
+        url: "https://devicehub.uz",
+        desc: "Полнофункциональная платформа интернет-магазина на базе full-stack e-commerce для поиска и покупки товаров.",
+        tags: ["Full-Stack", "E-commerce", "Store"],
         category: "Веб-платформа",
       },
       {

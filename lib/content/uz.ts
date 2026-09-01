@@ -109,20 +109,6 @@ export const uz: Content = {
     feat: "Asosiy loyihalarim",
     items: [
       {
-        name: "Python Error Analyzer",
-        url: "https://python-error-analyzer.vercel.app",
-        desc: "Python xatolarini tahlil qiluvchi va tez, aniq tushuntirish hamda yechimlar beruvchi AI-vositasi.",
-        tags: ["AI", "Python", "Developer Tool"],
-        category: "AI Vositasi",
-      },
-      {
-        name: "devicehub.uz",
-        url: "https://devicehub.uz",
-        desc: "Mahsulotlarni topish va sotib olish uchun full-stack e-commerce asosida qurilgan onlayn-do'kon platformasi.",
-        tags: ["Full-Stack", "E-commerce", "Store"],
-        category: "Veb-platforma",
-      },
-      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "AI-powered SaaS platform for generating and testing high-performing advertising creatives.",
@@ -130,10 +116,24 @@ export const uz: Content = {
         category: "AI Platforma",
       },
       {
+        name: "Python Error Analyzer",
+        url: "https://python-error-analyzer.vercel.app",
+        desc: "Python xatolarini tahlil qiluvchi va tez, aniq tushuntirish hamda yechimlar beruvchi AI-vositasi.",
+        tags: ["AI", "Python", "Developer Tool"],
+        category: "AI Vositasi",
+      },
+      {
         name: "TripOut",
         url: "https://tripout.uz",
         desc: "A full-stack travel platform designed to provide users with a modern web experience for discovering and managing travel-related services.",
         tags: ["Full-Stack", "Travel", "API"],
+        category: "Veb-platforma",
+      },
+      {
+        name: "devicehub.uz",
+        url: "https://devicehub.uz",
+        desc: "Mahsulotlarni topish va sotib olish uchun full-stack e-commerce asosida qurilgan onlayn-do'kon platformasi.",
+        tags: ["Full-Stack", "E-commerce", "Store"],
         category: "Veb-platforma",
       },
       {

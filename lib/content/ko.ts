@@ -109,20 +109,6 @@ export const ko: Content = {
     feat: "주요 프로젝트",
     items: [
       {
-        name: "Python Error Analyzer",
-        url: "https://python-error-analyzer.vercel.app",
-        desc: "Python 오류를 분석하고 즉각적인 이해하기 쉬운 설명과 해결책을 제공하는 AI 도구입니다.",
-        tags: ["AI", "Python", "Developer Tool"],
-        category: "AI 도구",
-      },
-      {
-        name: "devicehub.uz",
-        url: "https://devicehub.uz",
-        desc: "제품을 탐색하고 구매할 수 있는 풀스택 전자상거래 기반의 온라인 스토어 플랫폼입니다.",
-        tags: ["Full-Stack", "E-commerce", "Store"],
-        category: "웹 플랫폼",
-      },
-      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "고성능 광고 크리에이티브를 생성하고 테스트하는 AI 기반 SaaS 플랫폼입니다.",
@@ -130,10 +116,24 @@ export const ko: Content = {
         category: "AI 플랫폼",
       },
       {
+        name: "Python Error Analyzer",
+        url: "https://python-error-analyzer.vercel.app",
+        desc: "Python 오류를 분석하고 즉각적인 이해하기 쉬운 설명과 해결책을 제공하는 AI 도구입니다.",
+        tags: ["AI", "Python", "Developer Tool"],
+        category: "AI 도구",
+      },
+      {
         name: "TripOut",
         url: "https://tripout.uz",
         desc: "현대적인 웹 경험을 제공하여 여행 관련 서비스를 발견하고 관리할 수 있는 풀스택 여행 플랫폼입니다.",
         tags: ["Full-Stack", "Travel", "API"],
+        category: "웹 플랫폼",
+      },
+      {
+        name: "devicehub.uz",
+        url: "https://devicehub.uz",
+        desc: "제품을 탐색하고 구매할 수 있는 풀스택 전자상거래 기반의 온라인 스토어 플랫폼입니다.",
+        tags: ["Full-Stack", "E-commerce", "Store"],
         category: "웹 플랫폼",
       },
       {
