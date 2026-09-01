@@ -19,7 +19,7 @@ export default function RootLayout({
       <body>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var r=document.documentElement.style;r.scrollBehavior="auto";if("scrollRestoration" in history)history.scrollRestoration="manual";if(location.hash)history.replaceState(null,"",location.pathname+location.search);window.scrollTo(0,0);}catch(e){}})();`,
+            __html: `(function(){try{var d=document.documentElement;d.style.scrollBehavior="auto";if("scrollRestoration" in history)history.scrollRestoration="manual";if(location.hash)history.replaceState(null,"",location.pathname+location.search);var t=function(){window.scrollTo(0,0);window.scrollTo(0,0);};t();window.addEventListener("load",t);window.addEventListener("pageshow",t);document.addEventListener("DOMContentLoaded",t);setTimeout(t,0);setTimeout(t,150);setTimeout(t,500);}catch(e){}})();`,
           }}
         />
         {children}

@@ -20,7 +20,19 @@ export default function PortfolioClient() {
     if (window.location.hash) {
       history.replaceState(null, "", window.location.pathname + window.location.search);
     }
-    window.scrollTo(0, 0);
+    const goTop = () => {
+      window.scrollTo(0, 0);
+      window.scrollTo(0, 0);
+    };
+    goTop();
+    const t1 = setTimeout(goTop, 100);
+    const t2 = setTimeout(goTop, 400);
+    window.addEventListener("pageshow", goTop);
+    return () => {
+      clearTimeout(t1);
+      clearTimeout(t2);
+      window.removeEventListener("pageshow", goTop);
+    };
   }, []);
 
   useEffect(() => {
