@@ -1,6 +1,7 @@
 "use client";
 import { useState, useRef, useEffect } from "react";
 import { useLang } from "@/lib/lang-context";
+import Reveal from "./Reveal";
 
 interface Msg {
   role: "user" | "assistant";
@@ -44,16 +45,18 @@ export default function AIChat() {
   };
 
   return (
-    <section id="chat" className="relative py-24">
-      <div className="pointer-events-none absolute left-1/2 top-1/3 h-64 w-96 -translate-x-1/2 rounded-full bg-accent/8 blur-[110px]" />
+    <section id="chat" className="relative py-20 sm:py-24">
+      <div className="pointer-events-none absolute left-1/2 top-1/3 h-64 w-96 -translate-x-1/2 rounded-full bg-accent/8 blur-[75px]" />
       <div className="relative mx-auto max-w-3xl px-6">
-        <p className="flex items-center gap-3 text-sm font-semibold uppercase tracking-widest text-accent">
-          <span className="h-px w-8 bg-gradient-to-r from-accent to-transparent" />
-          05 — {t.labels.ai}
-        </p>
-        <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-          {t.chat.title}
-        </h2>
+        <Reveal>
+          <p className="flex items-center gap-3 text-sm font-semibold uppercase tracking-widest text-goldLabel">
+            <span className="h-px w-8 bg-gradient-to-r from-accent to-transparent" />
+            06 — {t.labels.ai}
+          </p>
+          <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
+            {t.chat.title}
+          </h2>
+        </Reveal>
 
         <div className="card gold-ring mt-8 flex h-[440px] flex-col overflow-hidden">
           <div className="flex-1 space-y-4 overflow-y-auto p-5">
@@ -68,7 +71,7 @@ export default function AIChat() {
                 <div
                   className={`max-w-[85%] whitespace-pre-wrap rounded-2xl px-4 py-3 text-sm ${
                     m.role === "user"
-                      ? "bg-gradient-to-br from-accent2 to-goldSoft text-ink font-medium"
+                      ? "bg-gradient-to-br from-accent2 to-goldSoft text-onGold font-medium"
                       : "bg-ink/60 text-mist ring-1 ring-accent/10"
                   }`}
                 >
@@ -96,7 +99,7 @@ export default function AIChat() {
                 <button
                   key={s}
                   onClick={() => send(s)}
-                  className="rounded-full border border-accent/20 px-3 py-1.5 text-xs text-mist transition-colors hover:border-accent hover:text-accent2"
+                  className="rounded-full border border-accent/20 px-3 py-1.5 text-xs text-mist transition-colors hover:border-accent hover:text-goldText"
                 >
                   {s}
                 </button>
@@ -116,12 +119,12 @@ export default function AIChat() {
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder={t.chat.placeholder}
-                className="flex-1 rounded-full border border-accent/20 bg-ink/60 px-4 py-2.5 text-sm text-white outline-none placeholder:text-mist/60 focus:border-accent"
+                className="flex-1 rounded-full border border-accent/20 bg-ink/60 px-4 py-2.5 text-sm text-fg outline-none placeholder:text-mist/60 focus:border-accent"
               />
               <button
                 type="submit"
                 disabled={loading || !input.trim()}
-                className="rounded-full bg-gradient-to-br from-accent2 to-goldSoft px-5 py-2.5 text-sm font-semibold text-ink shadow-glow transition-opacity disabled:opacity-40"
+                className="rounded-full bg-gradient-to-br from-accent2 to-goldSoft px-5 py-2.5 text-sm font-semibold text-onGold shadow-glow transition-opacity disabled:opacity-40"
               >
                 {t.chat.send}
               </button>

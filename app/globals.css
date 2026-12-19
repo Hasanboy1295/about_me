@@ -2,15 +2,68 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --bg: 9 9 17;
+  --body-fg: 226 229 237;
+  --fg: 255 255 255;
+  --mist: 156 163 180;
+  --ink: 15 15 26;
+  --surface: 20 20 34;
+  --accent: 212 175 55;
+  --accent2: 245 231 193;
+  --gold-soft: 184 150 46;
+  --gold-text: 245 231 193;
+  --gold-label: 212 175 55;
+  --on-gold: 8 7 5;
+
+  --glass-bg: rgba(18, 18, 24, 0.65);
+  --glass-border: rgba(212, 175, 55, 0.15);
+  --card-a: rgba(26, 26, 34, 0.6);
+  --card-b: rgba(10, 10, 14, 0.9);
+  --card-border: rgba(212, 175, 55, 0.12);
+  --grid-line: rgba(212, 175, 55, 0.05);
+  --scrollbar-track: #060609;
+  --grad-1: #f5e7c1;
+  --grad-2: #d4af37;
+  --grad-3: #8a6d1f;
+}
+
+html.light {
+  --bg: 250 249 246;
+  --body-fg: 31 27 23;
+  --fg: 17 15 13;
+  --mist: 108 104 98;
+  --ink: 232 225 213;
+  --surface: 255 255 255;
+  --gold-text: 107 78 15;
+  --gold-label: 122 92 14;
+
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(138, 106, 22, 0.22);
+  --card-a: rgba(255, 255, 255, 0.95);
+  --card-b: rgba(245, 239, 228, 0.9);
+  --card-border: rgba(138, 106, 22, 0.16);
+  --grid-line: rgba(138, 106, 22, 0.07);
+  --scrollbar-track: #f7f4ee;
+  --grad-1: #8a6416;
+  --grad-2: #6b4e0f;
+  --grad-3: #4a3508;
+}
+
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
+}
+html.light {
+  color-scheme: light;
 }
 
 body {
-  background-color: #060609;
-  color: #e5e7eb;
+  background-color: rgb(var(--bg));
+  color: rgb(var(--body-fg));
   font-family: var(--font-inter), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 ::selection {
@@ -18,34 +71,66 @@ body {
   color: #060609;
 }
 
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d4af37, #8a6d1f);
+  border-radius: 999px;
+  border: 2px solid var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #f5e7c1, #d4af37);
+}
+* {
+  scrollbar-color: #b8962e var(--scrollbar-track);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 2px;
+  border-radius: 999px;
+}
+
 .gradient-text {
-  background: linear-gradient(135deg, #f5e7c1 0%, #d4af37 45%, #8a6d1f 100%);
+  background: linear-gradient(135deg, var(--grad-1) 0%, var(--grad-2) 45%, var(--grad-3) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  transition: background 0.25s ease;
 }
 
 .glass {
-  background: rgba(18, 18, 24, 0.65);
+  background: var(--glass-bg);
   backdrop-filter: blur(14px);
-  border: 1px solid rgba(212, 175, 55, 0.15);
+  border: 1px solid var(--glass-border);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .card {
-  background: linear-gradient(180deg, rgba(26, 26, 34, 0.6) 0%, rgba(10, 10, 14, 0.9) 100%);
-  border: 1px solid rgba(212, 175, 55, 0.12);
+  background: linear-gradient(180deg, var(--card-a) 0%, var(--card-b) 100%);
+  border: 1px solid var(--card-border);
   border-radius: 1rem;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .grid-bg {
   background-image:
-    linear-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(212, 175, 55, 0.05) 1px, transparent 1px);
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 56px 56px;
 }
 
-.gold-ring {
-  position: relative;
+@layer components {
+  .gold-ring {
+    position: relative;
+  }
 }
 .gold-ring::before {
   content: "";
@@ -82,6 +167,17 @@ body {
   50% { transform: translateY(-14px); }
 }
 .animate-float { animation: float 7s ease-in-out infinite; }
+
+@keyframes orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes orbit-reverse {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+.animate-orbit { animation: orbit 16s linear infinite; }
+.animate-orbit-reverse { animation: orbit-reverse 16s linear infinite; }
 
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(24px); }

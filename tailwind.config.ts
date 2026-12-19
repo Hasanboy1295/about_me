@@ -8,16 +8,21 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#060609",
-        surface: "#0e0e13",
-        accent: "#D4AF37",
-        accent2: "#F5E7C1",
-        mist: "#9CA3AF",
-        goldSoft: "#B8962E",
+        canvas: "rgb(var(--bg) / <alpha-value>)",
+        ink: "rgb(var(--ink) / <alpha-value>)",
+        surface: "rgb(var(--surface) / <alpha-value>)",
+        accent: "rgb(var(--accent) / <alpha-value>)",
+        accent2: "rgb(var(--accent2) / <alpha-value>)",
+        mist: "rgb(var(--mist) / <alpha-value>)",
+        goldSoft: "rgb(var(--gold-soft) / <alpha-value>)",
+        fg: "rgb(var(--fg) / <alpha-value>)",
+        goldText: "rgb(var(--gold-text) / <alpha-value>)",
+        goldLabel: "rgb(var(--gold-label) / <alpha-value>)",
+        onGold: "rgb(var(--on-gold) / <alpha-value>)",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-        display: ["var(--font-space)", "serif"],
+        display: ["var(--font-space)", "system-ui", "sans-serif"],
       },
       boxShadow: {
         glow: "0 0 40px rgba(212, 175, 55, 0.18)",

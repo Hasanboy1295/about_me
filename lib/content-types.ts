@@ -17,7 +17,11 @@ export interface Experience {
   role: string;
   company: string;
   period: string;
+  url?: string;
+  current?: boolean;
+  summary?: string;
   points: string[];
+  stack: string[];
 }
 
 export interface TechGroup {
@@ -25,8 +29,19 @@ export interface TechGroup {
   items: string[];
 }
 
+export type ServiceIcon = "code" | "api" | "ai" | "cloud" | "database" | "mobile";
+
+export interface ServiceItem {
+  icon: ServiceIcon;
+  name: string;
+  desc: string;
+  points: string[];
+}
+
 export interface Content {
   nav: NavLink[];
+  navRole: string;
+  hire: string;
   hero: {
     badge: string;
     name: string;
@@ -39,17 +54,35 @@ export interface Content {
     stats: { value: string; label: string }[];
     langs: { code: string; label: string; level: string }[];
   };
-  about: { title: string; body: string[] };
+  about: {
+    title: string;
+    body: string[];
+    badge1: string;
+    badge2: string;
+    skillsTitle: string;
+    skills: { name: string; percent: number }[];
+  };
   tech: {
     title: string;
     subtitle: string;
     groups: TechGroup[];
   };
-  exp: { title: string; items: Experience[] };
+  services: {
+    title: string;
+    subtitle: string;
+    items: ServiceItem[];
+  };
+  exp: {
+    title: string;
+    current: string;
+    items: Experience[];
+    achievement: { title: string; date: string; desc: string };
+  };
   projects: { title: string; view: string; feat: string; items: Project[] };
   labels: {
     about: string;
     skills: string;
+    services: string;
     experience: string;
     work: string;
     ai: string;
@@ -63,6 +96,20 @@ export interface Content {
     github: string;
     linkedin: string;
     website: string;
+    form: {
+      name: string;
+      email: string;
+      subject: string;
+      message: string;
+      send: string;
+      sending: string;
+      sent: string;
+      failed: string;
+      namePlaceholder: string;
+      emailPlaceholder: string;
+      subjectPlaceholder: string;
+      messagePlaceholder: string;
+    };
   };
   chat: {
     title: string;

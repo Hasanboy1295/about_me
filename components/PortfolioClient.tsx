@@ -5,6 +5,7 @@ import Navbar from "./Navbar";
 import Hero from "./Hero";
 import About from "./About";
 import Tech from "./Tech";
+import Services from "./Services";
 import Experience from "./Experience";
 import Projects from "./Projects";
 import AIChat from "./AIChat";
@@ -46,6 +47,7 @@ export default function PortfolioClient() {
         <Hero />
         <About />
         <Tech />
+        <Services />
         <Experience />
         <Projects />
         <AIChat />
