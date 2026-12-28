@@ -329,6 +329,29 @@ export const ko: Content = {
     feat: "주요 프로젝트",
     items: [
       {
+        name: "BiLumix Hub",
+        images: ["/projects/bilumix-overview.webp", "/projects/bilumix-consultation.webp"],
+        desc: "AI 피부 분석 데이터를 위한 관리자 대시보드입니다. 통계와 상담 데이터를 보여 주고 기기, 매장, 브랜드 매니저를 관리합니다.",
+        tags: ["Dashboard", "Analytics", "Full-Stack"],
+        category: "분석 대시보드",
+      },
+      {
+        name: "송이송이 꽃집",
+        url: "https://songi-flower.vercel.app",
+        images: ["/projects/flower.webp"],
+        desc: "고객이 꽃을 한 송이씩 골라 꽃다발을 만들고 실시간 가격을 보며 주문하는 꽃집 데모 사이트입니다. 한국어와 영어를 지원합니다.",
+        tags: ["Next.js", "TypeScript", "E-commerce"],
+        category: "데모 웹사이트",
+      },
+      {
+        name: "볕뉘 카페",
+        url: "https://byeotnwi-cafe.vercel.app",
+        images: ["/projects/cafe.webp"],
+        desc: "시간대에 따라 바뀌는 첫 화면, 3D 자리 예약, 채팅 안내를 갖춘 카페 데모 사이트입니다. 한국어와 영어를 지원합니다.",
+        tags: ["Next.js", "Three.js", "AI Chat"],
+        category: "데모 웹사이트",
+      },
+      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "고성능 광고 크리에이티브를 생성하고 테스트하는 AI 기반 SaaS 플랫폼입니다.",

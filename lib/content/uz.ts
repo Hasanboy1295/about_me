@@ -329,6 +329,29 @@ export const uz: Content = {
     feat: "Asosiy loyihalarim",
     items: [
       {
+        name: "BiLumix Hub",
+        images: ["/projects/bilumix-overview.webp", "/projects/bilumix-consultation.webp"],
+        desc: "AI teri tahlili uchun boshqaruv paneli: statistika, konsultatsiya ma'lumotlari, qurilmalar, do'konlar va brend menejerlarini boshqarish.",
+        tags: ["Dashboard", "Analytics", "Full-Stack"],
+        category: "Analitika paneli",
+      },
+      {
+        name: "Songi Songi Flower",
+        url: "https://songi-flower.vercel.app",
+        images: ["/projects/flower.webp"],
+        desc: "Gul do'koni uchun demo sayt: mijoz buketni donalab yig'adi, narxni darhol ko'radi va buyurtma beradi. Koreys va ingliz tillarida.",
+        tags: ["Next.js", "TypeScript", "E-commerce"],
+        category: "Demo sayt",
+      },
+      {
+        name: "Byeotnwi Cafe",
+        url: "https://byeotnwi-cafe.vercel.app",
+        images: ["/projects/cafe.webp"],
+        desc: "Kafe uchun demo sayt: kun vaqtiga qarab o'zgaradigan bosh sahifa, 3D stol band qilish va chat yordamchi. Koreys va ingliz tillarida.",
+        tags: ["Next.js", "Three.js", "AI Chat"],
+        category: "Demo sayt",
+      },
+      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "Samarali reklama kreativlarini yaratish va sinash uchun AI asosidagi SaaS platforma.",

@@ -7,7 +7,8 @@ export interface NavLink {
 
 export interface Project {
   name: string;
-  url: string;
+  url?: string;
+  images?: string[];
   desc: string;
   tags: string[];
   category: string;

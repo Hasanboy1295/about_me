@@ -47,6 +47,9 @@ PROJECTS:
 3. StaticEngine (staticengine.com): AI-powered SaaS platform for generating and testing high-performing advertising creatives.
 4. TripOut (tripout.uz): full-stack travel platform.
 5. Mehrob.uz (mehrob-fm app): Flutter-based cross-platform mobile application with backend integration.
+6. BiLumix Hub: admin dashboard for AI skin analysis with statistics, consultation data, and management of devices, stores and brand managers.
+7. Songi Songi Flower (songi-flower.vercel.app): flower shop demo where customers build a bouquet stem by stem with a live price. Korean and English.
+8. Byeotnwi Cafe (byeotnwi-cafe.vercel.app): cafe demo website with 3D table booking and a chat assistant. Korean and English.
 
 RULES:
 - Answer ONLY about Khasanboy Albert using the facts above.

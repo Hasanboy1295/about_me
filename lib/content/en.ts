@@ -329,6 +329,29 @@ export const en: Content = {
     feat: "Featured Projects",
     items: [
       {
+        name: "BiLumix Hub",
+        images: ["/projects/bilumix-overview.webp", "/projects/bilumix-consultation.webp"],
+        desc: "Admin dashboard for AI skin analysis: statistics, consultation data, and management of devices, stores and brand managers.",
+        tags: ["Dashboard", "Analytics", "Full-Stack"],
+        category: "Analytics Dashboard",
+      },
+      {
+        name: "Songi Songi Flower",
+        url: "https://songi-flower.vercel.app",
+        images: ["/projects/flower.webp"],
+        desc: "Flower shop demo where customers build a bouquet stem by stem with a live price, then place an order. Korean and English.",
+        tags: ["Next.js", "TypeScript", "E-commerce"],
+        category: "Demo Website",
+      },
+      {
+        name: "Byeotnwi Cafe",
+        url: "https://byeotnwi-cafe.vercel.app",
+        images: ["/projects/cafe.webp"],
+        desc: "Cafe demo website with a hero that follows the time of day, 3D table booking and a chat assistant. Korean and English.",
+        tags: ["Next.js", "Three.js", "AI Chat"],
+        category: "Demo Website",
+      },
+      {
         name: "StaticEngine",
         url: "https://staticengine.com",
         desc: "AI-powered SaaS platform for generating and testing high-performing advertising creatives.",
